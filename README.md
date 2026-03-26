@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Amarnath Behera 👋
 
-<!--
-**amarnath-behera/amarnath-behera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Kentico Certified Developer | Full Stack .NET Developer  
 
-Here are some ideas to get you started:
+I specialize in building scalable CMS-driven applications using Kentico Xperience and ASP.NET Core.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tech Stack
+- ASP.NET Core
+- Kentico Xperience
+- C#
+- SQL Server
+- JavaScript, jQuery
+- HTML, CSS
+
+## 📌 What I Do
+- CMS Development (Kentico)
+- Web Application Development
+- Backend APIs & Integrations
+
+## 🌐 Connect with me
+- LinkedIn: https://www.linkedin.com/in/amarnath-behera/
+- Facebook: https://www.facebook.com/Mr.AmarnathBehera/
